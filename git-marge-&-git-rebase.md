@@ -52,7 +52,7 @@ Git merge와 git rebase는 브랜치를 통합하는 방법
 
 
 
-**git fetch: **
+**git fetch:**
 
 **동작:** 원격 저장소의 최신 커밋과 브랜치를 로컬로 가져온다.
 
