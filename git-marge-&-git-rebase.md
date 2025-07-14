@@ -54,3 +54,6 @@ git pull: git fetch와 git merge를 결합한 명령어
 변경 이력 파악 어려움
 **특징:** 원격과 로컬을 자동으로 동기화
 **사용:** 빠르게 원격 저장소와 동기화하고 싶은 경우
+
+
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/5763faa4-521b-4cd5-bd4f-d9f81af89193" />
